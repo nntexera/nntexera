@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nntexera"><img src="https://img.shields.io/badge/github-teixeira--dev-181717?style=flat&logo=github" /></a>
-  <a href="https://www.linkedin.com/in/nntexera/"><img src="https://img.shields.io/badge/linkedin-teixeira--dev-0A66C2?style=flat&logo=linkedin" /></a>
+  <a href="https://github.com/nntexera"><img src="https://img.shields.io/badge/github-nntexera-181717?style=flat&logo=github" /></a>
+  <a href="https://www.linkedin.com/in/nntexera/"><img src="https://img.shields.io/badge/linkedin-nntexera-0A66C2?style=flat&logo=linkedin" /></a>
 </p>
 
 <blockquote align="center">
